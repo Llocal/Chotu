@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PhoneCare Hub</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_catalog">कैटलॉग</string>
+    <string name="nav_repair">रिपेयर</string>
+    <string name="nav_admin">एडमिन</string>
+    <string name="whatsapp_chat">WhatsApp चैट</string>
+    <string name="call_shop">कॉल करें</string>
+    <string name="track_job">जॉब शीट ट्रैक</string>
+    <string name="book_repair">रिपेयर बुक करें</string>
+    <string name="share_pdf_bill">PDF बिल शेयर</string>
+    <string name="share_whatsapp_bill">WhatsApp बिल</string>
+</resources>

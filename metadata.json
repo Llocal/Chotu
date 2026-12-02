@@ -1,0 +1,6 @@
+{
+  "name": "PhoneCare Hub",
+  "description": "मोबाइल शॉप, एक्सेसरीज़ कैटलॉग, रिपेयरिंग बुकिंग व लाइव जॉब शीट ट्रैकिंग, स्टॉक और डिजिटल बिलिंग ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
